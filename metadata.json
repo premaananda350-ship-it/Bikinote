@@ -1,0 +1,6 @@
+{
+  "name": "VidyaNote",
+  "description": "Convert any YouTube lecture or educational video into structured study notes, revision sheets, practice quizzes, and downloadable A4 PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
